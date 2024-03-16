@@ -1,6 +1,6 @@
-# [Home](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/wiki)
+## [Home](/wiki)
 
-# [Services](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/wiki/Services)
+## [Services](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/wiki/Services)
 
 [How to add a Nuget pacakge to my project]()
 
