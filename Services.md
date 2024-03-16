@@ -100,7 +100,6 @@ Currently there is only one type of encryption, but I intent to add more.
 #### AesEncryptionService
 Uses the intrinsic C# [Aes[(https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-8.0) encryption class to encrypt and decrypt data.
 
-
 ### Encryption Sample
 > [!NOTE]
 There is curently no sample. It's on my TODO list.
@@ -118,6 +117,14 @@ Pretty much all the interfacse implemented in all services are in the pacakge.
 There are no samples for this, it's a supporting package.
 
 ## MonoGame.Randomchaos.Services.Noise
+The noise package has services that are used to generate noise.
 
+### KeijiroPerlinService
+This service implements Keijiro's super handy perlin noise implementation which can be found [here](https://github.com/keijiro/PerlinNoise). It is based on the original implementation by [Ken Perlin](http://mrl.nyu.edu/~perlin/noise/).
+
+### VoronoiNoiseService
+This service can generate noise based on the Voronoi or Worely [noise function](https://en.wikipedia.org/wiki/Worley_noise).
 
 ### Noise Sample
+[!TIP]
+See [Sample.MonoGame.Randomchaos.Services.Noise]()
