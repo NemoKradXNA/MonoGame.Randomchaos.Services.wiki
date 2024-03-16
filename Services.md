@@ -111,7 +111,7 @@ This package has the InputHandlerService, this service can be configured to mana
 > [!NOTE]
 There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
 
-## MonoGame.Randomchaos.Services.Interfaces
+## Interfaces
 Pretty much all the interfacse implemented in all services are in the pacakge.
 
 > [!NOTE]
