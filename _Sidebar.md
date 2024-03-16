@@ -1,4 +1,4 @@
-## [Home](/wiki)
+## [Home](./wiki)
 
 ## [Services](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/wiki/Services)
 
