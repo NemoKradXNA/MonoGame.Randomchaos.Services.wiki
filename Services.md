@@ -18,7 +18,7 @@ or, you could define a property in your class that just gets the IKeyboardStateM
 protected IKeyboardStateManager _kbManager { get { return Game.Services.GetService<IInputStateService>().KeyboardManager; } }
 ```
 
-and ten check for the key press like this:
+and then check for the key press like this:
 ```cs
 if(_kbManager.KeyPress(Keys.Q))
 {
@@ -71,25 +71,25 @@ public class AudioService : ServiceBase<IAudioService>, IAudioService
 ```
 
 ## Audio
-This service pacakge is used to manage all your audio calls, from playing music to playing sound effects and managing their volume independanlty and with a master volume.
+This service package is used to manage all your audio calls, from playing music to playing sound effects and managing their volume independently and with a master volume.
 
 ### Audio Sample
 > [!NOTE]
-There is curently no sample. It's on my TODO list.
+There is currently no sample. It's on my TODO list.
 
 ## Camera
 This service package gives you a camera that can be used for both orthographic and perspective projection. There are a number of useful functions in here for making your camera look at a target, transform 3D world positions into 2D screen space coordinates and many more.
 
 ### Camera Sample
 > [!NOTE]
-There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+There is currently no sample. It's on my TODO list. Though, this service is used in many samples.
 
 ## Coroutine
-When XNA was no longer supported by Microsoft, I turned to Unity and to this day still use Unity either at work or for hobby projects. One of the many things I liked in Unity was the Coroutines, so this is my implementation of corouties in MonoGame.
+When XNA was no longer supported by Microsoft, I turned to Unity and to this day still use Unity either at work or for hobby projects. One of the many things I liked in Unity was the Coroutines, so this is my implementation of coroutines in MonoGame.
 
 ### Coroutine Sample
 > [!NOTE]
-There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+There is currently no sample. It's on my TODO list. Though, this service is used in many samples.
 
 ## Encryption
 Some of us might want to secure data via encryption, this service gives you the ability to do this. You may have a number of reasons for encrypting data, one could be a high score table, you don't want people just opening up your json or text file used to store the high scores and just editing it.
@@ -102,17 +102,17 @@ Uses the intrinsic C# [Aes[(https://learn.microsoft.com/en-us/dotnet/api/system.
 
 ### Encryption Sample
 > [!NOTE]
-There is curently no sample. It's on my TODO list.
+There is currently no sample. It's on my TODO list.
 
 ## Input
-This package has the InputHandlerService, this service can be configured to manage, GamePad, Keybaord, Mouse and Touch inputs.
+This package has the InputHandlerService, this service can be configured to manage, GamePad, Keyboard, Mouse and Touch inputs.
 
 ### Input Sample
 > [!NOTE]
-There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+There is currently no sample. It's on my TODO list. Though, this service is used in many samples.
 
 ## Interfaces
-Pretty much all the interfacse implemented in all services are in the pacakge.
+Pretty much all the interfaces implemented in all services are in the package.
 
 > [!NOTE]
 There are no samples for this, it's a supporting package.
@@ -131,8 +131,15 @@ This service can generate noise based on the Voronoi or Worely [noise function](
 See [Sample.MonoGame.Randomchaos.Services.Noise](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/Sample.MonoGame.Randomchaos.Services.Noise)
 
 ## Peer-To-Peer (P2P) Networking
-This package has the P2PService service in it used to create P2P connetions. For more information on peer-to-peer networking see [here](https://en.wikipedia.org/wiki/Peer-to-peer).
+This package has the P2PService service in it used to create P2P connections. For more information on peer-to-peer networking see [here](https://en.wikipedia.org/wiki/Peer-to-peer).
 
 ### P2P Sample
 > [!Tip]
 See [SampleMonoGame.Randomchaos.Services.P2P](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/SampleMonoGame.Randomchaos.Services.P2P)
+
+## Scene Management
+This package is home to the SceneService service used for scene management. There have been a few samples for XNA/MonoGame for scene management, but if I am honest, I never did like them very much. My implementation of a scene manager also integrates many of my other services and utilities.
+
+### Scene Management Sample
+> [!TIP]
+See [Sample.MonoGame.Randomchaos.Services.Scene](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/Sample.MonoGame.Randomchaos.Services.Scene)
