@@ -69,3 +69,55 @@ For example, the class definition of the Audio service looks like this:
 ```cs
 public class AudioService : ServiceBase<IAudioService>, IAudioService
 ```
+
+## MonoGame.Randomchaos.Services.Audio
+This service pacakge is used to manage all your audio calls, from playing music to playing sound effects and managing their volume independanlty and with a master volume.
+
+### Audio Sample
+> [!NOTE]
+There is curently no sample. It's on my TODO list.
+
+## MonoGame.Randomchaos.Services.Camera
+This service package gives you a camera that can be used for both orthographic and perspective projection. There are a number of useful functions in here for making your camera look at a target, transform 3D world positions into 2D screen space coordinates and many more.
+
+### Camera Sample
+> [!NOTE]
+There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+
+## CoroutineService
+When XNA was no longer supported by Microsoft, I turned to Unity and to this day still use Unity either at work or for hobby projects. One of the many things I liked in Unity was the Coroutines, so this is my implementation of corouties in MonoGame.
+
+### MonoGame.Randomchaos.Services.Coroutine
+> [!NOTE]
+There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+
+## MonoGame.Randomchaos.Services.Encryption
+Some of us might want to secure data via encryption, this service gives you the ability to do this. You may have a number of reasons for encrypting data, one could be a high score table, you don't want people just opening up your json or text file used to store the high scores and just editing it.
+
+### Encryption Services
+Currently there is only one type of encryption, but I intent to add more.
+
+#### AesEncryptionService
+Uses the intrinsic C# [Aes[(https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-8.0) encryption class to encrypt and decrypt data.
+
+
+### Encryption Sample
+> [!NOTE]
+There is curently no sample. It's on my TODO list.
+
+## MonoGame.Randomchaos.Services.Input
+
+### Input Sample
+> [!NOTE]
+There is curently no sample. It's on my TODO list. Though, this service is used in many samples.
+
+## MonoGame.Randomchaos.Services.Interfaces
+Pretty much all the interfacse implemented in all services are in the pacakge.
+
+[!NOTE]
+There are no samples for this, it's a supporting package.
+
+## MonoGame.Randomchaos.Services.Noise
+
+
+### Noise Sample
