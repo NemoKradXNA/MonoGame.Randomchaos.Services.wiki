@@ -113,7 +113,7 @@ There is curently no sample. It's on my TODO list. Though, this service is used 
 ## MonoGame.Randomchaos.Services.Interfaces
 Pretty much all the interfacse implemented in all services are in the pacakge.
 
-[!NOTE]
+> [!NOTE]
 There are no samples for this, it's a supporting package.
 
 ## MonoGame.Randomchaos.Services.Noise
@@ -126,5 +126,5 @@ This service implements Keijiro's super handy perlin noise implementation which 
 This service can generate noise based on the Voronoi or Worely [noise function](https://en.wikipedia.org/wiki/Worley_noise).
 
 ### Noise Sample
-[!TIP]
+> [!TIP]
 See [Sample.MonoGame.Randomchaos.Services.Noise]()
