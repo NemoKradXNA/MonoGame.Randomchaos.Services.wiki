@@ -129,3 +129,10 @@ This service can generate noise based on the Voronoi or Worely [noise function](
 ### Noise Sample
 > [!TIP]
 See [Sample.MonoGame.Randomchaos.Services.Noise](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/Sample.MonoGame.Randomchaos.Services.Noise)
+
+## Peer-To-Peer (P2P) Networking
+This package has the P2PService service in it used to create P2P connetions. For more information on peer-to-peer networking see [here](https://en.wikipedia.org/wiki/Peer-to-peer).
+
+### P2P Sample
+> [!Tip]
+See [SampleMonoGame.Randomchaos.Services.P2P](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/SampleMonoGame.Randomchaos.Services.P2P)
