@@ -4,14 +4,9 @@
 ### [Services](./Services)
 <hr>
 
-### [How to add a Nuget pacakge to my project]()
-<hr>
+### How To's
 
-### [How to configure the Input Service]()
-<hr>
-
-### [How to configure the Audio Service]()
-<hr>
-
-### [How to configure the Scene Service]()
-<hr>
+- [How to add a Nuget pacakge to my project]()
+- [How to configure the Input Service]()
+- [How to configure the Audio Service]()
+- [How to configure the Scene Service]()
