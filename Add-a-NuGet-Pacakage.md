@@ -1,6 +1,6 @@
 # How to add a NuGet pacakge to my project...
 
-I have had a few people ask how to do this since I started publishing my packages as Nuget packages. I thought it was something all C# developers know about, and I guess it is if you do it for a living, or have been coding for a while in the hobby, but if you are new to Visual Studio, you’re learning C# and MonogGame, it's not that obvious on how to add them, or even where to find them.
+I have had a few people ask how to do this since I started publishing my packages as NuGet packages. I thought it was something all C# developers know about, and I guess it is if you do it for a living, or have been coding for a while in the hobby, but if you are new to Visual Studio, you’re learning C# and MonogGame, it's not that obvious on how to add them, or even where to find them.
 
 So, the idea of this tutorial is to cover the basics of adding a package into your MonoGame project (this will work for any C# project, not just MonoGame)
 
@@ -10,13 +10,13 @@ I'll start by creating a new project in Visual Studio.
 I am going to select the type of MonoGame project I want to make, in this case a Cross-Platform project.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/3e18ab66-0860-4644-b4bb-b37ff6f5a55f)
 
-Once my project has been created, I can start adding in some Nuget packages.
+Once my project has been created, I can start adding in some NuGet packages.
 
 ## Manage NuGet packages...
 In your project you should be able to see an item called Dependencies, if we right click this we get a popup menu like this.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/9f910583-371c-460f-976a-023fd6197164)
 
-We can now select 'Manage NugEt packages...' and this will open up the NuGet package manager for your project, and it will look something like this.
+We can now select 'Manage NuGet packages...' and this will open up the NuGet package manager for your project, and it will look something like this.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/84315bb4-526b-4135-a69d-a2b8e0680e26)
 
 As you can see, there are already two packages installed for the project, these are added by the MonoGame template we selected when creating the project.
@@ -31,10 +31,10 @@ The manager will go off and get an un filtered list of NuGet packages, not sure 
 We can see at the top, we can enter some search criteria, let’s enter, 'MonoGame.Randomchaos', this will return us ALL packages that start with this criteria.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/bd5ac08b-ba51-4834-8f7a-e75ad0b291bf)
 
-We can now either scroll down until we find the package we want, or because we know the name of the package we are after, just enter its fill name in the search criteria.
+We can now either scroll down until we find the package we want, or because we know the name of the package we are after, just enter its full name in the search criteria.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/4382d0bc-fd7a-4912-8d95-9c1ab642a864)
 
-We can now click on this package to get ay information on it, when we do the right hand panel is populated.
+We can now click on this package to get information about it, when we do the right hand panel is populated.
 ![image](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/assets/2579338/48d74f19-90e0-4ff5-8e09-f73f072a58c3)
 
 We can now either look at the different versions (this has some that are depricated, no longer supported, or had a bug in it)
