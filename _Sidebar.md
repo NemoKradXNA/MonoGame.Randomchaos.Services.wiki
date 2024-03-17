@@ -4,6 +4,9 @@
 ### [Services](./Services)
 # 
 
+### [Templates][./Templates]
+# 
+
 ### How To's
 
 - [How to add a NuGet pacakge to my project](./Add-a-NuGet-Pacakage)
