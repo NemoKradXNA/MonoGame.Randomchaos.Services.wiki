@@ -4,6 +4,9 @@
 ### [Services](./Services)
 # 
 
+### [Utilities, Extensions and other classes](./Utilities,-Extensions-and-other-handy-classes)
+# 
+
 ### [Templates](./Templates)
 # 
 
