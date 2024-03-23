@@ -1,5 +1,5 @@
 # Configure the Scene Service
-The scene service [MonoGame.Randomchaos.Services.Scene](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/MonoGame.Randomchaos.Services.Scene)
+The scene service [MonoGame.Randomchaos.Services.Scene](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/MonoGame.Randomchaos.Services.Scene) is used to manage the scenes you create in your game. The scene is where you are going to put all your game logic, so splash scenes, options scenes, high score scene and the game scene.
 
 In order to use the [SceneService](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/blob/main/MonoGame.Randomchaos.Services.Scene/Services/SceneService.cs) you will need to add the MonoGame.Randomchaos.Services.Scene pacakge to your project. I have a quick guide on how to add NuGet packages to your project [here](./Add-a-NuGet-Pacakage) if you have not done this before.
 
@@ -188,3 +188,4 @@ protected override void LoadContent()
 
 Now you are ready to go and create your own scenes and use the SceneService to manage them.
 
+There is a full sample for this [here](https://github.com/NemoKradXNA/MonoGame.Randomchaos.Services/tree/main/Sample.MonoGame.Randomchaos.Services.Scene).
