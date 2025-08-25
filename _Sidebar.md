@@ -16,3 +16,6 @@
 - [How to configure the Input Service](./Configure-the-Input-Service)
 - [How to configure the Audio Service](./Configure-the-Audio-Service)
 - [How to configure the Scene Service](./Configure-the-Scene-Service)
+
+### Terrain
+[Terrain](./Terrain)
